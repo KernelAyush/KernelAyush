@@ -1,6 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36856663/README.md)
-![Ayush • KernelAyush](./ayush.svg)
-
 I'm **Ayush**, a first-year engineering student building Python applications. I'm interested in how software handles imperfect data, from missing stock records to résumés that describe the same skill in different words.
 
 ### Selected projects
